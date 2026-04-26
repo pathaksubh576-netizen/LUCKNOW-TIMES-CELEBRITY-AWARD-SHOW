@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Lucknow Times</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Noto+Serif+Devanagari&display=swap" rel="stylesheet">
+
+<style>
+
+body {
+  margin: 0;
+  background: #f3f3f3;
+  font-family: 'Noto Serif Devanagari', serif;
+}
+
+/* HEADER */
+header {
+  background: white;
+  text-align: center;
+  padding: 15px;
+  border-bottom: 3px solid black;
+}
+
+header h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 48px;
+  margin: 0;
+}
+
+header span {
+  color: red;
+}
+
+.tagline {
+  font-size: 14px;
+  color: gray;
+}
+
+/* LAYOUT */
+.container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 25px;
+  padding: 20px;
+}
+
+/* ARTICLE */
+.article {
+  background: white;
+  padding: 25px;
+}
+
+.category {
+  color: red;
+  font-weight: bold;
+}
+
+.headline {
+  font-size: 34px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.author {
+  color: red;
+  font-size: 22px;
+}
+
+.meta {
+  color: gray;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+.article p {
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.question {
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+/* SIDEBAR */
+.sidebar {
+  background: white;
+  padding: 20px;
+}
+
+.sidebar img {
+  width: 100%;
+  border-radius: 5px;
+}
+
+.box {
+  border-top: 2px solid black;
+  margin-top: 20px;
+  padding-top: 10px;
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+  color: gray;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+  header h1 {
+    font-size: 32px;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>LUCKNOW <span>TIMES</span></h1>
+  <div class="tagline">आपका शहर, आपकी खबर</div>
+</header>
+
+<div class="container">
+
+  <!-- LEFT CONTENT -->
+  <div class="article">
+
+    <div class="category">EXCLUSIVE INTERVIEW</div>
+
+    <div class="headline">
+      “कॉलेज लाइफ को रियल तरीके से दिखाना ही मेरा पैशन है”
+    </div>
+
+    <div class="author">– Subh Pathak</div>
+
+    <div class="meta">Lucknow | 26 April 2026</div>
+
+    <p><b>Lucknow:</b> आज के डिजिटल दौर में जहां हर कोई कंटेंट बना रहा है, वहीं कुछ लोग अपनी अलग पहचान बना रहे हैं। ऐसे ही एक नाम हैं Subh Pathak...</p>
+
+    <div class="question">प्रश्न: अपने बारे में बताएं?</div>
+    <p>मेरा नाम Subh Pathak है। मैं एक कॉलेज व्लॉगर हूँ और YouTube पर कंटेंट बनाता हूँ...</p>
+
+    <div class="question">प्रश्न: आप किस तरह का कंटेंट बनाते हैं?</div>
+    <p>मैं कॉलेज लाइफ, रियल स्टूडेंट लाइफ और गेमिंग से जुड़ा कंटेंट बनाता हूँ...</p>
+
+    <div class="question">प्रश्न: Future plans क्या हैं?</div>
+    <p>मैं अपने कंटेंट को और आगे बढ़ाना चाहता हूँ और एक strong digital identity बनाना चाहता हूँ...</p>
+
+  </div>
+
+  <!-- RIGHT SIDEBAR -->
+  <div class="sidebar">
+
+    <img src="C:\Users\patha\Desktop\New folder\subh.jpg.jpeg" alt="Subh Pathak">
+
+    <div class="box">
+      <h3>Subh Pathak At A Glance</h3>
+      <p>📍 Rampur Tappewan</p>
+      <p>🎥 YouTuber | Gamer</p>
+      <p>🎯 College Life Content</p>
+    </div>
+
+    <div class="box">
+  <h3>Connect</h3>
+
+  <p>
+    <a href="https://www.instagram.com/pathak_20_?igsh=MW50emQ5M3I1aWF0Mw==" target="_blank" style="text-decoration:none; color:black;">
+      <i class="fab fa-instagram" style="color:#E1306C; margin-right:8px;"></i>
+      Instagram
+    </a>
+  </p>
+
+
+  <p>
+    <a href="https://youtube.com/@subh_gamerzzz?si=5IY8dLcvDQMhT-v8" target="_blank" style="text-decoration:none; color:black;">
+      <i class="fab fa-youtube" style="color:red; margin-right:8px;"></i>
+      YouTube
+    </a>
+  </p>
+
+</div>
+
+<img src="C:\Users\patha\Desktop\WhatsApp Image 2026-04-25 at 5.57.15 PM.jpeg" 
+style="width:100%; margin-top:15px; border-radius:5px;">
+
+<div class="footer">
+  © Lucknow Times | Digital News Platform
+</div>
+
+</body>
+</html>
